@@ -1,0 +1,6 @@
+{
+  "name": "Trap Devil",
+  "description": "TRAP DEVIL – NOT A SAFE LEVEL: A funny, adventurous 2D pixel-art troll platformer with 60 unique trap-filled levels across 12 worlds and 2 boss battles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Trap Devil</string>
+    <string name="game_subtitle">NOT A SAFE LEVEL</string>
+    <string name="action_play">PLAY</string>
+    <string name="action_continue">CONTINUE</string>
+    <string name="action_levels">LEVELS</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">RESUME</string>
+    <string name="action_restart">RESTART</string>
+    <string name="action_next_level">NEXT LEVEL</string>
+    <string name="action_menu">MENU</string>
+    <string name="action_reset_progress">RESET PROGRESS</string>
+    <string name="label_deaths">DEATHS</string>
+    <string name="label_level">LVL</string>
+    <string name="label_sound">SFX</string>
+    <string name="label_music">BGM</string>
+    <string name="label_left">Left</string>
+    <string name="label_right">Right</string>
+    <string name="label_jump">Jump</string>
+    <string name="label_paused">PAUSED</string>
+    <string name="label_level_clear">LEVEL CLEAR!</string>
+    <string name="label_boss_defeated">TRAP DEVIL DEFEATED!</string>
+    <string name="label_select_level">SELECT LEVEL</string>
+    <string name="hint_controls">Arrows / Space on keyboard</string>
+</resources>
+
